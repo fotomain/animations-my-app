@@ -8,6 +8,15 @@
   <!-- Web -->
 </p>
 
+
+echo "# animations-my-app" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/fotomain/animations-my-app.git
+git push -u origin main
+
 ## Launch your own
 
 [![Launch with Expo](https://github.com/expo/examples/blob/master/.gh-assets/launch.svg?raw=true)](https://launch.expo.dev/?github=https://github.com/expo/examples/tree/master/with-reanimated)
